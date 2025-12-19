@@ -18,7 +18,7 @@ top_movies_all_time_final.csv
 - Scaled revenue values for readability
 
 ## How to Run
-cd D:\Projects\CodeAlpha_Tasks\Task 3 Visualization
+cd "D:\Projects\CodeAlpha_DataAnalytics\Task 3 Visualization"
 python visualization.py
 
 ## Recommended Graphs for Submission
