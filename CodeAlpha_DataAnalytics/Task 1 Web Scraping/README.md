@@ -22,7 +22,7 @@ Wikipedia – List of highest-grossing films
 File: top_movies_all_time_final.csv
 
 ## How to Run
-cd "D:\Projects\CodeAlpha_DataAnalytics\Task 1 Web Scraping"
+cd "..\Task 1 Web Scraping"
 python scraper.py
 
 
