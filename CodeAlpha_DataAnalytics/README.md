@@ -27,15 +27,15 @@ Python, Requests, Pandas, Matplotlib, Seaborn, lxml
 pip install -r requirements.txt
 	
 2. Run Task 1:
-cd "D:\Projects\CodeAlpha_DataAnalytics\Task 1 Web Scraping"
+cd "..\Task 1 Web Scraping"
 python scraper.py
 
 3. Run Task 2:
-cd "D:\Projects\CodeAlpha_DataAnalytics\Task 2 EDA"
+cd "..\Task 2 EDA"
 python eda.py
 
 4. Run Task 3:
-cd "D:\Projects\CodeAlpha_DataAnalytics\Task 3 Visualization"
+cd "..\Task 3 Visualization"
 python visualization.py
 
 🎓 Learning Outcomes
