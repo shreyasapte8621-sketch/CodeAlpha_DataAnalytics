@@ -20,7 +20,7 @@ EDA focuses on understanding data quality and structure.
 Visualizations are handled separately in Task 3.
 
 ## How to Run
-cd "D:\Projects\CodeAlpha_DataAnalytics\Task 2 EDA"
+cd "..\Task 2 EDA"
 python eda.py
 
 ## Learning Outcomes
